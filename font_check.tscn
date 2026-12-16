@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<toolset>
+	<node_type>CanvasLayer</node_type>
+	<name>FontCheck</name>
+	<property_name>inherit
+</property_name>
+	<property_name>rect_size
+</property_name>
+	<value>Vector2(854, 480)</value>
+</property_name>
+	<child_names>
+		<item>
+			<name>instructions</name>
+			<name>RichTextLabel</name>
+		</item>
+		<item>
+			<name>test_labels</name>
+			<name>VBoxContainer</name>
+		</item>
+	</child_names>
+</toolset>
