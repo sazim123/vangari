@@ -1,6 +1,3 @@
-# STARTING TEMPLATE — Claude Code must verify and fix this against the real project.
-# Needs: export_presets.cfg with an "Android" preset, the Android build template installed
-# (project/android/build) if gradle build or plugins are used, and Git LFS for big assets.
 name: Build Android APK
 
 on:
