@@ -1,3 +1,6 @@
+# STARTING TEMPLATE — Claude Code must verify and fix this against the real project.
+# Needs: export_presets.cfg with an "Android" preset, the Android build template installed
+# (project/android/build) if gradle build or plugins are used, and Git LFS for big assets.
 name: Build Android APK
 
 on:
@@ -27,7 +30,7 @@ jobs:
 
       - name: Debug keystore and editor settings
         run: |
-          keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999 -deploy
+          keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999
           mv debug.keystore /root/debug.keystore
           godot --headless --quit -e || true
           cat > ~/.config/godot/editor_settings-4.tres <<'SETTINGS'
